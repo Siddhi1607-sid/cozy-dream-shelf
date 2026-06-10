@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Review Shelf</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <button id="closeAppBtn" class="close-app-btn" title="Close app">×</button>
+  <main class="app">
+    <header>
+      <h1>Book Review</h1>
+      <p>My bookshelf</p>
+    </header>
+
+    <section class="form-panel">
+      <input id="titleInput" type="text" placeholder="Book title" />
+      <input id="authorInput" type="text" placeholder="Author" />
+
+      <select id="ratingInput">
+        <option value="5">5 stars</option>
+        <option value="4">4 stars</option>
+        <option value="3">3 stars</option>
+        <option value="2">2 stars</option>
+        <option value="1">1 star</option>
+      </select>
+
+      <textarea id="reviewInput" placeholder="Write a short review"></textarea>
+
+      <button id="addBookBtn">Add Book</button>
+    </section>
+
+    <section class="shelf-panel">
+    <h2>My Shelf</h2>
+    <div id="emptyMessage" class="empty">No books yet. Add your first one.</div>
+
+    <div class="shelf">
+        <img class="cat-peek" src="catpix.gif" alt="Pixel cat peeking from shelf" />
+        <div id="bookList" class="book-list"></div>
+    </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
